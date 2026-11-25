@@ -1,107 +1,138 @@
-================================================================================
-				   CLAIMXPRESS (CXP) OOIDA INTEGRATION
-					 COMPREHENSIVE DOCUMENTATION
-================================================================================
+# ClaimXPress (CXP) OOIDA Integration - Comprehensive Documentation
 
-DOCUMENTATION GENERATED: 2026-11-25
+> **Generated:** 2026-11-25
 
 This comprehensive documentation set provides complete information about:
-✓ ClaimXPress database schema
-✓ OOIDA integration architecture
-✓ Master data and transaction tables
-✓ Data mappings and transformations
-✓ SQL procedures and stored procedures
-✓ C# entities and service classes
-✓ File locations and structure
-✓ Configuration and deployment
 
-================================================================================
-DOCUMENTATION FILES (4 Main Documents + This README)
-================================================================================
+- ✓ ClaimXPress database schema
+- ✓ OOIDA integration architecture
+- ✓ Master data and transaction tables
+- ✓ Data mappings and transformations
+- ✓ SQL procedures and stored procedures
+- ✓ C# entities and service classes
+- ✓ File locations and structure
+- ✓ Configuration and deployment
 
-1. CXP_DOCUMENTATION_INDEX.md (RECOMMENDED START HERE)
-   - Master index and quick reference guide
-   - Quick navigation for all topics
-   - Key numbers and statistics
-   - Troubleshooting quick reference
-   - File locations at a glance
-   START HERE if you want an overview
+---
 
-2. CXP_DATABASE_SCHEMA_DOCUMENTATION.md
-   - Database overview and architecture
-   - 24 SQL data loading procedures listed
-   - Core database tables and columns
-   - OOIDA integration architecture
-   - Master vs transaction data classification
-   READ THIS for schema details
+## Documentation Files (5 Main Documents + This README)
 
-3. CXP_DATA_MAPPING_AND_TRANSFORMATION.md
-   - Detailed data mappings (OOIDA → CXP)
-   - Field-by-field transformation logic
-   - Mapping patterns and conventions
-   - Validation and error handling
-   - SQL merge patterns explained
-   READ THIS to understand transformations
+### 1. 📌 **CXP_DOCUMENTATION_INDEX.md** (RECOMMENDED START HERE)
 
-4. CXP_OOIDA_FILE_INVENTORY.md
-   - Complete file directory structure
-   - Detailed inventory of all 24 SQL procedures
-   - Configuration files and their contents
-   - SSIS package information
-   - C# classes (entities, contracts, mappers, UI)
-   - Schema definition files for all LOBs
-   - Deployment flow diagram
-   READ THIS to find specific files
+- Master index and quick reference guide
+- Quick navigation for all topics
+- Key numbers and statistics
+- Troubleshooting quick reference
+- File locations at a glance
 
-================================================================================
-QUICK FACTS
-================================================================================
+**Start here if you want an overview**
 
-PROJECT:                 ClaimXPress (CXP) Insurance Claims Management System
-INTEGRATION TYPE:        OOIDA (Owner-Operator Independent Drivers Association)
-INSURANCE LINE:          Line 5 - Commercial Auto (Trucking)
+### 2. 📋 **CXP_DATABASE_SCHEMA_DOCUMENTATION.md**
 
-SOURCE SYSTEM:           OOIDA_TruckPolicyClaims database
-STAGING DATABASE:        OOIDA_ETLSTG (ETL transformation layer)
-TARGET SYSTEM:           OOIDA_ClaimsXpress database
+- Database overview and architecture
+- 24 SQL data loading procedures listed
+- Core database tables and columns
+- OOIDA integration architecture
+- Master vs transaction data classification
 
-SQL PROCEDURES:          24 total (5 master data + 14 transaction + 5 utility)
-DATABASE TABLES:         50+ in target schema
-CONFIGURATION FILES:     2 (main + variant)
-C# CLASSES:              174+ (129 entities + 25 contracts + 20 services)
-SCHEMA FILES:            279+ (7 lines of business)
+**Read this for schema details**
 
-================================================================================
-KEY LOCATIONS
-================================================================================
+### 3. 🔄 **CXP_DATA_MAPPING_AND_TRANSFORMATION.md**
 
-SQL Procedures:
-  C:\Code\ClaimsXPress\Scripts\SQL\usp_LoadCXP*.sql
+- Detailed data mappings (OOIDA → CXP)
+- Field-by-field transformation logic
+- Mapping patterns and conventions
+- Validation and error handling
+- SQL merge patterns explained
 
-Configuration:
-  C:\Code\ClaimsXPress\UAT Deployment Scripts\SSISDeployment\Config\RunOOIDAETLConfig.xml
+**Read this to understand transformations**
 
-SSIS Package:
-  C:\Code\ClaimsXPress\SSIS Package\Ispac\Load OOIDA Claims Data.ispac
+### 4. 📁 **CXP_OOIDA_FILE_INVENTORY.md**
 
-PowerShell Scripts:
-  C:\Code\ClaimsXPress\Scripts\Shell\Run-OOIDA.ps1
+- Complete file directory structure
+- Detailed inventory of all 24 SQL procedures
+- Configuration files and their contents
+- SSIS package information
+- C# classes (entities, contracts, mappers, UI)
+- Schema definition files for all LOBs
+- Deployment flow diagram
 
-C# Classes:
-  C:\Code\ClaimsXPress\Systema.Sims\Systema.Sims.BusinessObjects\Claims\
-  C:\Code\ClaimsXPress\Systema.Sims\API.Service\
-  C:\Code\ClaimsXPress\Systema.Sims\API.DataContract\
+**Read this to find specific files**
 
-Database Schemas:
-  C:\Code\ClaimsXPress\Systema.Sims\Databases-ClientSchemas\
+### 5. 🎯 **CXP_MASTER_DATA_AND_OOIDA_DOCUMENTATION.md**
 
-================================================================================
-DATA FLOW OVERVIEW
-================================================================================
+- Complete master data tables with column descriptions
+- Transaction tables with data flow
+- OOIDA import pipeline details
+- Missing mappings and gaps analysis
+- Validation recommendations
 
+**Read this for comprehensive reference**
+
+---
+
+## Quick Facts
+
+| Item | Details |
+|---|---|
+| **PROJECT** | ClaimXPress (CXP) Insurance Claims Management System |
+| **INTEGRATION TYPE** | OOIDA (Owner-Operator Independent Drivers Association) |
+| **INSURANCE LINE** | Line 5 - Commercial Auto (Trucking) |
+| | |
+| **SOURCE SYSTEM** | OOIDA_TruckPolicyClaims database |
+| **STAGING DATABASE** | OOIDA_ETLSTG (ETL transformation layer) |
+| **TARGET SYSTEM** | OOIDA_ClaimsXpress database |
+| | |
+| **SQL PROCEDURES** | 24 total (5 master data + 14 transaction + 5 utility) |
+| **DATABASE TABLES** | 50+ in target schema |
+| **CONFIGURATION FILES** | 2 (main + variant) |
+| **C# CLASSES** | 174+ (129 entities + 25 contracts + 20 services) |
+| **SCHEMA FILES** | 279+ (7 lines of business) |
+
+---
+
+## Key Locations
+
+### SQL Procedures
+```
+C:\Code\ClaimsXPress\Scripts\SQL\usp_LoadCXP*.sql
+```
+
+### Configuration
+```
+C:\Code\ClaimsXPress\UAT Deployment Scripts\SSISDeployment\Config\RunOOIDAETLConfig.xml
+```
+
+### SSIS Package
+```
+C:\Code\ClaimsXPress\SSIS Package\Ispac\Load OOIDA Claims Data.ispac
+```
+
+### PowerShell Scripts
+```
+C:\Code\ClaimsXPress\Scripts\Shell\Run-OOIDA.ps1
+```
+
+### C# Classes
+```
+C:\Code\ClaimsXPress\Systema.Sims\Systema.Sims.BusinessObjects\Claims\
+C:\Code\ClaimsXPress\Systema.Sims\API.Service\
+C:\Code\ClaimsXPress\Systema.Sims\API.DataContract\
+```
+
+### Database Schemas
+```
+C:\Code\ClaimsXPress\Systema.Sims\Databases-ClientSchemas\
+```
+
+---
+
+## Data Flow Overview
+
+```
 OOIDA_TruckPolicyClaims (Source)
 		↓
-   [SSIS Package]
+	[SSIS Package]
 		↓
 OOIDA_ETLSTG (Staging Layer)
   - stg.BusAutoVehicle
@@ -137,236 +168,253 @@ OOIDA_ClaimsXpress (Target)
   - Claims management interface
   - Policy verification
   - Payment processing
+```
 
-================================================================================
-DOCUMENTATION STRUCTURE
-================================================================================
+---
+
+## Documentation Structure
 
 Each document is organized by section:
 
-SCHEMA DOCUMENTATION:
-  • Overview and architecture
-  • Key SQL procedures with purposes
-  • Database table definitions
-  • Field lists with types
-  • Key relationships and foreign keys
+### Schema Documentation
+- Overview and architecture
+- Key SQL procedures with purposes
+- Database table definitions
+- Field lists with types
+- Key relationships and foreign keys
 
-TRANSFORMATION DOCUMENTATION:
-  • Source-to-target field mappings
-  • Data type conversions
-  • Business logic and calculations
-  • Deduplication patterns
-  • Validation rules
-  • Error handling
+### Transformation Documentation
+- Source-to-target field mappings
+- Data type conversions
+- Business logic and calculations
+- Deduplication patterns
+- Validation rules
+- Error handling
 
-FILE INVENTORY:
-  • Directory tree structure
-  • File locations and paths
-  • File counts and categories
-  • Configuration parameter details
-  • Deployment and execution flow
+### File Inventory
+- Directory tree structure
+- File locations and paths
+- File counts and categories
+- Configuration parameter details
+- Deployment and execution flow
 
-================================================================================
-MASTER DATA TABLES (Reference/Lookup)
-================================================================================
+---
+
+## Master Data Tables (Reference/Lookup)
 
 Loaded via simple INSERT (usp_LoadCXPVehicleType, etc.):
-  ✓ VehicleType (vehicle classification)
-  ✓ VehicleMake (manufacturer)
-  ✓ VehicleModel (model)
-  ✓ CoverageType (coverage classification)
-  ✓ Insurer (insurance company)
-  ✓ ReserveType (reserve categorization)
-  ✓ Jurisdiction (geographic codes)
-  ✓ InsuranceLine (line of business)
 
-================================================================================
-TRANSACTION DATA TABLES (Operational)
-================================================================================
+- ✓ VehicleType (vehicle classification)
+- ✓ VehicleMake (manufacturer)
+- ✓ VehicleModel (model)
+- ✓ CoverageType (coverage classification)
+- ✓ Insurer (insurance company)
+- ✓ ReserveType (reserve categorization)
+- ✓ Jurisdiction (geographic codes)
+- ✓ InsuranceLine (line of business)
+
+---
+
+## Transaction Data Tables (Operational)
 
 Loaded via MERGE operations (insert + update):
-  ✓ Policy (insurance policies)
-  ✓ PolicyPeriod (coverage periods)
-  ✓ PolicyPeriodUnit (coverage units/items)
-  ✓ Insured (policyholders)
-  ✓ Driver (drivers on policies)
-  ✓ Vehicle (vehicles on policies)
-  ✓ Claim (claim headers)
-  ✓ Claimant (injured parties)
-  ✓ Coverage (coverage records)
-  ✓ ClaimantCoverage (claimant-coverage eligibility)
-  ✓ Reserve (financial reserves)
-  ✓ Payment (payment records)
-  ✓ AddressBook (master addresses)
-  ✓ Contact (contact information)
 
-================================================================================
-COMMON SQL PATTERNS
-================================================================================
+- ✓ Policy (insurance policies)
+- ✓ PolicyPeriod (coverage periods)
+- ✓ PolicyPeriodUnit (coverage units/items)
+- ✓ Insured (policyholders)
+- ✓ Driver (drivers on policies)
+- ✓ Vehicle (vehicles on policies)
+- ✓ Claim (claim headers)
+- ✓ Claimant (injured parties)
+- ✓ Coverage (coverage records)
+- ✓ ClaimantCoverage (claimant-coverage eligibility)
+- ✓ Reserve (financial reserves)
+- ✓ Payment (payment records)
+- ✓ AddressBook (master addresses)
+- ✓ Contact (contact information)
 
-DYNAMIC SQL WITH QUOTENAME:
-  SET @SQL = 'MERGE ' + QUOTENAME(@TargetDatabase) + '.dbo.TableName'
-  EXEC sp_executesql @SQL
+---
 
-DEDUPLICATION WITH CTE:
-  WITH Ranked AS (
-	SELECT *, ROW_NUMBER() OVER (PARTITION BY Key ORDER BY Priority DESC) AS rn
+## Common SQL Patterns
+
+### Dynamic SQL with QUOTENAME
+```sql
+SET @SQL = 'MERGE ' + QUOTENAME(@TargetDatabase) + '.dbo.TableName'
+EXEC sp_executesql @SQL
+```
+
+### Deduplication with CTE
+```sql
+WITH Ranked AS (
+	SELECT *, 
+		   ROW_NUMBER() OVER (PARTITION BY Key ORDER BY Priority DESC) AS rn
 	FROM SourceTable
-  )
-  SELECT * FROM Ranked WHERE rn = 1
+)
+SELECT * FROM Ranked WHERE rn = 1
+```
 
-MERGE PATTERN (All transaction loads):
-  BEGIN TRANSACTION
+### MERGE Pattern (All transaction loads)
+```sql
+BEGIN TRANSACTION
 	MERGE TargetTable
 	USING (source query)
 	ON Target.Key = Source.Key
 	WHEN MATCHED AND conditions THEN UPDATE ...
 	WHEN NOT MATCHED THEN INSERT ...
 	OUTPUT action INTO #MergeOutput
-  COMMIT/ROLLBACK based on @DebugOnly flag
+COMMIT/ROLLBACK based on @DebugOnly flag
+```
 
-EXTERNAL KEY FORMAT:
-  Policy:    PolNo
-  Vehicle:   PolNo;Lob;SeqNo;PL
-  Driver:    PolNo;Lob;SeqNo
-  Claim:     ClaimNumber
-  Claimant:  ClaimNumber;ClaimantSeq
-  Insured:   CustCode
+### External Key Format
 
-================================================================================
-EXECUTION SEQUENCE
-================================================================================
+| Entity | Format |
+|---|---|
+| **Policy** | PolNo |
+| **Vehicle** | PolNo;Lob;SeqNo;PL |
+| **Driver** | PolNo;Lob;SeqNo |
+| **Claim** | ClaimNumber |
+| **Claimant** | ClaimNumber;ClaimantSeq |
+| **Insured** | CustCode |
 
-1. SET CONFIGURATION
-   Edit: RunOOIDAETLConfig.xml
-   Update: ServerName, database names, file paths
+---
 
-2. CREATE STAGING DATABASE
-   Run: Create-OOIDA_ETL DB.ps1
-   Creates: OOIDA_ETLSTG schema
+## Execution Sequence
 
-3. EXTRACT TO STAGING
-   Run: Run-OOIDA.ps1 -Package "Load OOIDA Claims Data"
-   SSIS loads: OOIDA_TruckPolicyClaims → OOIDA_ETLSTG (stg.* tables)
+### 1. SET CONFIGURATION
+Edit: `RunOOIDAETLConfig.xml`  
+Update: ServerName, database names, file paths
 
-4. TRANSFORM AND LOAD
-   Execute: usp_LoadMaster stored procedure
-   Sequence:
-	 - Master data first (VehicleType, Make, Model, Coverage, Insurer)
-	 - Party data (Insured, Driver, Contact, Address)
-	 - Policy data (Policy, PolicyPeriod, Vehicle)
-	 - Claim data (Claim, Claimant, Coverage)
-	 - Financial data (Reserve, Payment)
+### 2. CREATE STAGING DATABASE
+Run: `Create-OOIDA_ETL DB.ps1`  
+Creates: OOIDA_ETLSTG schema
 
-5. VERIFY AND PUBLISH
-   Check: Migration logs and row counts
-   Result: OOIDA_ClaimsXpress ready for application
+### 3. EXTRACT TO STAGING
+Run: `Run-OOIDA.ps1 -Package "Load OOIDA Claims Data"`  
+SSIS loads: OOIDA_TruckPolicyClaims → OOIDA_ETLSTG (stg.* tables)
 
-================================================================================
-KEY CONVENTIONS
-================================================================================
+### 4. TRANSFORM AND LOAD
+Execute: `usp_LoadMaster` stored procedure  
 
-INSURANCE LINE IDENTIFIER:
-  InsuranceLineID = 5 (Commercial Auto / Trucking)
-  Used to separate OOIDA data from other lines of business
+**Sequence:**
+- Master data first (VehicleType, Make, Model, Coverage, Insurer)
+- Party data (Insured, Driver, Contact, Address)
+- Policy data (Policy, PolicyPeriod, Vehicle)
+- Claim data (Claim, Claimant, Coverage)
+- Financial data (Reserve, Payment)
 
-ENTERED BY / UPDATED BY:
-  Set to 'OOIDA Conversion' for all migrated records
-  Identifies records from OOIDA integration process
+### 5. VERIFY AND PUBLISH
+Check: Migration logs and row counts  
+Result: OOIDA_ClaimsXpress ready for application
 
-EXTERNAL KEY:
-  Traces record from source OOIDA system
-  Format varies by entity type (see patterns above)
-  Used for update detection and audit
+---
 
-DEBUG MODE:
-  @DebugOnly = 1 (rollback, test run)
-  @DebugOnly = 0 (commit, actual load)
+## Key Conventions
 
-STATUS DEFAULTS:
-  Active: 1 (true)
-  Included: '' (empty for drivers)
-  Unlisted: 0 (false)
+### INSURANCE LINE IDENTIFIER
+**InsuranceLineID = 5** (Commercial Auto / Trucking)  
+Used to separate OOIDA data from other lines of business
 
-================================================================================
-TROUBLESHOOTING
-================================================================================
+### ENTERED BY / UPDATED BY
+Set to **'OOIDA Conversion'** for all migrated records  
+Identifies records from OOIDA integration process
 
-MERGE fails with foreign key violation:
-  → Check procedure execution order in usp_LoadMaster
-  → Master data must load before transaction data
-  → Parent tables must load before child tables
+### EXTERNAL KEY
+- Traces record from source OOIDA system
+- Format varies by entity type (see patterns above)
+- Used for update detection and audit
 
-Duplicate records inserted:
-  → Verify WHERE NOT EXISTS or ROW_NUMBER filters
-  → Check deduplication CTE logic
+### DEBUG MODE
+- **@DebugOnly = 1** (rollback, test run)
+- **@DebugOnly = 0** (commit, actual load)
 
-Data type mismatch errors:
-  → Review CAST/CONVERT statements
-  → Check string length constraints
+### STATUS DEFAULTS
+- **Active:** 1 (true)
+- **Included:** '' (empty for drivers)
+- **Unlisted:** 0 (false)
 
-Mapping fails (ExternalKey not found):
-  → Verify ExternalKey format matches expectations
-  → Check join conditions in MERGE source query
+---
 
-Checkpoint resume issues:
-  → Delete checkpoint files in CheckpointFolderPath
-  → Restart load from beginning
+## Troubleshooting
 
-================================================================================
-RELATED DOCUMENTATION
-================================================================================
+### MERGE fails with foreign key violation
+→ Check procedure execution order in usp_LoadMaster  
+→ Master data must load before transaction data  
+→ Parent tables must load before child tables
+
+### Duplicate records inserted
+→ Verify WHERE NOT EXISTS or ROW_NUMBER filters  
+→ Check deduplication CTE logic
+
+### Data type mismatch errors
+→ Review CAST/CONVERT statements  
+→ Check string length constraints
+
+### Mapping fails (ExternalKey not found)
+→ Verify ExternalKey format matches expectations  
+→ Check join conditions in MERGE source query
+
+### Checkpoint resume issues
+→ Delete checkpoint files in CheckpointFolderPath  
+→ Restart load from beginning
+
+---
+
+## Related Documentation
 
 This documentation complements:
-  • SQL Server Management Studio (schema view)
-  • SSIS Designer (package design)
-  • Visual Studio (C# code)
-  • CXP Application documentation
-  • OOIDA system documentation
-  • Business requirements documentation
 
-================================================================================
-VERSION HISTORY
-================================================================================
+- SQL Server Management Studio (schema view)
+- SSIS Designer (package design)
+- Visual Studio (C# code)
+- CXP Application documentation
+- OOIDA system documentation
+- Business requirements documentation
 
-v1.0 - 2026-11-25
-  Initial comprehensive documentation creation
-  - Database schema documentation
-  - Data mapping and transformation guide
-  - File inventory and structure
-  - Documentation index and quick reference
+---
 
-================================================================================
-HOW TO USE THIS DOCUMENTATION
-================================================================================
+## Version History
 
-FOR QUICK OVERVIEW:
-  1. Read: CXP_DOCUMENTATION_INDEX.md (this provides the overview)
-  2. Jump to specific topics using table of contents
+### v1.0 - 2026-11-25
 
-FOR DETAILED SCHEMA INFORMATION:
-  1. Read: CXP_DATABASE_SCHEMA_DOCUMENTATION.md
-  2. Find your table in core database tables section
-  3. Review columns and relationships
+Initial comprehensive documentation creation
 
-FOR MAPPING QUESTIONS:
-  1. Read: CXP_DATA_MAPPING_AND_TRANSFORMATION.md
-  2. Find your entity in the mapping sections
-  3. See field-by-field transformations
+- Database schema documentation
+- Data mapping and transformation guide
+- File inventory and structure
+- Documentation index and quick reference
 
-FOR FILE LOCATION QUESTIONS:
-  1. Read: CXP_OOIDA_FILE_INVENTORY.md
-  2. Use directory structure
-  3. Find specific procedure or class
+---
 
-FOR TROUBLESHOOTING:
-  1. Check: CXP_DOCUMENTATION_INDEX.md → Troubleshooting section
-  2. Review: CXP_DATABASE_SCHEMA_DOCUMENTATION.md → Validation section
-  3. Examine: CXP_DATA_MAPPING_AND_TRANSFORMATION.md → Error Handling section
+## How to Use This Documentation
 
-================================================================================
-GETTING HELP
-================================================================================
+### FOR QUICK OVERVIEW
+1. Read: `CXP_DOCUMENTATION_INDEX.md` (this provides the overview)
+2. Jump to specific topics using table of contents
+
+### FOR DETAILED SCHEMA INFORMATION
+1. Read: `CXP_DATABASE_SCHEMA_DOCUMENTATION.md`
+2. Find your table in core database tables section
+3. Review columns and relationships
+
+### FOR MAPPING QUESTIONS
+1. Read: `CXP_DATA_MAPPING_AND_TRANSFORMATION.md`
+2. Find your entity in the mapping sections
+3. See field-by-field transformations
+
+### FOR FILE LOCATION QUESTIONS
+1. Read: `CXP_OOIDA_FILE_INVENTORY.md`
+2. Use directory structure
+3. Find specific procedure or class
+
+### FOR TROUBLESHOOTING
+1. Check: `CXP_DOCUMENTATION_INDEX.md` → Troubleshooting section
+2. Review: `CXP_DATABASE_SCHEMA_DOCUMENTATION.md` → Validation section
+3. Examine: `CXP_DATA_MAPPING_AND_TRANSFORMATION.md` → Error Handling section
+
+---
+
+## Getting Help
 
 If you can't find what you're looking for:
 
@@ -376,15 +424,22 @@ If you can't find what you're looking for:
 4. Consult CXP system documentation
 5. Contact the database architect or development team
 
-================================================================================
+---
 
-Generated: 2026-11-25
-Documentation Set: 4 comprehensive markdown files + this README
-Total Documentation: ~61 KB
-Procedures Documented: 24 SQL procedures
-Classes Documented: 174+ C# classes
-Tables Documented: 50+ database tables
+## Documentation Summary
 
-All files are located in: C:\Code\
+| Metric | Value |
+|---|---|
+| **Generated** | 2026-11-25 |
+| **Documentation Set** | 5 comprehensive markdown files + this README |
+| **Total Documentation** | ~115 KB |
+| **Procedures Documented** | 24 SQL procedures |
+| **Classes Documented** | 174+ C# classes |
+| **Tables Documented** | 50+ database tables |
+| **Location** | All files in: `C:\Code\` |
 
-================================================================================
+---
+
+**All files are located in:** `C:\Code\`
+
+**Start with:** `CXP_DOCUMENTATION_INDEX.md` or `CXP_MASTER_DATA_AND_OOIDA_DOCUMENTATION.md`
